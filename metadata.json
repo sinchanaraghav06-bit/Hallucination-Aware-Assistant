@@ -1,0 +1,5 @@
+{
+  "name": "VeriRAG: Hallucination-Aware Assistant",
+  "description": "A high-fidelity RAG-based query system focused on reducing hallucinations for programming and general knowledge, featuring citation tracking and confidence scoring.",
+  "requestFramePermissions": []
+}
